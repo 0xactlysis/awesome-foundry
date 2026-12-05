@@ -65,7 +65,7 @@ Frameworks, plugins and utilities for Foundry.
 - [Quick POC](https://github.com/zobront/quickpoc) - easy POC template generation from the command line.
 - [Solplot](https://github.com/0xClandestine/solplot) - A Foundry plugin that enables you to plot charts within solidity.
 - [Vulcan](https://github.com/nomoixyz/vulcan) - Development framework for Foundry projects, with a focus on developer experience and readability.
-
+- [Fortobuilder](https://github.com/0xactlysis/Fortobuilder) - Lightweight local caching shim for Foundry that caches Git submodules and checks out exact pinned commit hashes offline.
 
 ## Templates & Libraries
 
